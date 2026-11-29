@@ -19,12 +19,12 @@
   - people4: Documentation of the project and rules for follow
   - me(leader)5: Technical part, group manager and legislation Explication
        
-  - Practical part:
-    - Attack: Me explain one flow about "How hackers start on exploration and gain access a something of you"
-       - Here i show commands, explain techniques and ask peoples if they seeing this before(peoples asks)
+- Practical part:
+  - Attack: Me explain one flow about "How hackers start on exploration and gain access a something of you"
+    - Here i show commands, explain techniques and ask peoples if they seeing this before(peoples asks)
          
-    - defense: Me explain "how the defense can detect,locked or fixed vulnerabilities"
-       - Here i show commands for peoples, how the defense work and how they can defense normal peoples in daily life.
+  - defense: Me explain "how the defense can detect,locked or fixed vulnerabilities"
+    - Here i show commands for peoples, how the defense work and how they can defense normal peoples in daily life.
 
 
 - Final message of this project:
@@ -34,3 +34,5 @@
 
           
         
+
+
