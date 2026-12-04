@@ -1,2 +1,2 @@
 # Projetos
-lugar onde vou mostrar meus projetos finalizados.
+Place where i show my finished projects
