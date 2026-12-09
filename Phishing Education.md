@@ -1,5 +1,5 @@
 # Phishing Education:
-# Context: My first School work when i decided make a "Phishing Simulation" in .E.T.I.Professor-Fontes(INFOTEC2025)
+# Context: My first School work when i decided make a "Phishing Simulation" in E.E.T.I.Professor-Fontes(INFOTEC2025)
 
 - What is this: Project created to teach common peoples a protect yourself in internet.
   
